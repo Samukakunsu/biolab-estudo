@@ -1,0 +1,6 @@
+BIOLAB — NOVA VERSÃO
+1. Extraia o ZIP em outra pasta. Não substitua o sistema antigo.
+2. Copie seu .env anterior para esta pasta, ou renomeie .env.example para .env e configure a chave e o ID de voz do ElevenLabs.
+3. Abra esta pasta no VS Code. No PowerShell: npm.cmd run local
+4. Abra http://localhost:3000. Se o servidor antigo estiver rodando, encerre-o com Ctrl+C antes.
+Node.js 22+; sem dependências npm adicionais. A voz usa a API ElevenLabs e pode consumir créditos. Os MP3 são armazenados em cache. As respostas e aulas concluídas ficam no armazenamento local do navegador. Não publique a chave .env. Para publicar o servidor, implemente autenticação e limites de uso antes de expor a API à internet.
